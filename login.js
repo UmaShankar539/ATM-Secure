@@ -44,6 +44,7 @@ login.addEventListener("click",()=>{
     {
         message.innerText="Invalid credintails";
         pin.value="";
+        name=prompt("Enter your name").trim().toLowerCase();
     }
 })
 let action;
