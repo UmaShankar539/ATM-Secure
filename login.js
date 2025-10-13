@@ -37,27 +37,27 @@ login.addEventListener("click",()=>{
     if(storedData && pin.value==storedData.pass)
     {
         container.style.display="none";
-        oper.style.display="block"
+        oper.style.display="block";
 
     }
     else
     {
-        message.innerText="Invalid credintails";
+        alert("invalid credintials")
         pin.value="";
         name=prompt("Enter your name").trim().toLowerCase();
     }
 })
 let action;
 operation.addEventListener("click",(e)=>
-{
+{   
     if(e.target.innerText=="Credit")
-    {
+    {    message.innerText="";
         action=e.target.innerText;
     oper.style.display="none";
     deposit.style.display="block";
     }
     else if(e.target.innerText=="Debit")
-    {
+    {    message.innerText="";
          action=e.target.innerText;
          oper.style.display="none";
          deposit.style.display="block";
@@ -65,6 +65,7 @@ operation.addEventListener("click",(e)=>
         // dsubmit.setAttribute("id","wSubmit");    
     }
     else if(e.target.innerText=="CheckBalance"){
+         message.innerText="";
          oper.style.display="none";
           action=e.target.innerText;
            let storedData=JSON.parse(localStorage.getItem(name));
