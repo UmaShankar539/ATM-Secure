@@ -43,6 +43,7 @@ login.addEventListener("click",()=>{
     else
     {
         message.innerText="Invalid credintails";
+        pin.value="";
     }
 })
 let action;
